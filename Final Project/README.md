@@ -98,7 +98,7 @@ For the hypothetical individual in the notebook, the model predicts Class 0 (low
 
 | File | Description |
 | --- | --- |
-| `AI240_Sleep_Quality_Classroom_Version.ipynb` | Final Jupyter Notebook implementation |
+| `final_project.ipynb` | Final Jupyter Notebook implementation |
 | `digital_lifestyle_benchmark_2025.csv` | Dataset used in the project |
 | `README.md` | Project documentation |
 
